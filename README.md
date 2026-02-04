@@ -13,6 +13,9 @@ This repository demonstrates fundamental Git operations including branching, mer
 - `/tests` - Test files
 
 ## Git Commands Used
-## Features
-- Calculator with basic operations
-- User authentication system
+<<<<<<< HEAD
+## Project Features
+- Mathematical calculator module with basic operations
+- Secure user authentication and login system
+- Application logging functionality
+>>>>>>> feature/readme-update-b
