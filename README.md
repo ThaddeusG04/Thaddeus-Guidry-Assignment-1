@@ -13,4 +13,6 @@ This repository demonstrates fundamental Git operations including branching, mer
 - `/tests` - Test files
 
 ## Git Commands Used
-(This section will be updated as you progress through the assignment)
+## Features
+- Calculator with basic operations
+- User authentication system
